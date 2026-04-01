@@ -68,3 +68,5 @@ total 4
 -rw-r--r--. 1 danny danny   0 Apr  1 15:29 access.log
 -rw-r--r--. 1 danny danny 505 Apr  1 15:29 error.log
 ```
+
+<img width="1596" height="307" alt="Screenshot 2026-04-01 152519" src="https://github.com/user-attachments/assets/4d08b045-18d7-45b5-91d3-89d3a53a125d" />
